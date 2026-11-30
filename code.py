@@ -46,3 +46,4 @@ print("Maximum number:", max_number)
 # 5. Find the length of the list
 list_length = len(numbers)
 print("Length of the list:", list_length)
+ 

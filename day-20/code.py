@@ -122,3 +122,19 @@ print(maxx)
         
     
     
+a=[1,2,4,2,4,6,2,5,4]
+i=0
+maxx=0
+while(i<len(a)):
+    j=i
+    le=1
+    while(j+1<len(a)):
+        if(a[j]<a[j+1]):
+            le+=1
+        else:
+            if(le>maxx):
+                maxx=le
+            break
+        j+=1
+    i+=1
+print(maxx)

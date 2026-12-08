@@ -73,3 +73,24 @@ print("Maximum number:", max_number)
 list_length = len(numbers)
 print("Length of the list:", list_length)
  
+
+
+
+ l=[10,20,35,85,70,26]
+for i in l:
+  print(i)
+l.append(54)
+print(l)
+l.remove(35)
+# print(l)
+# print(max(l))
+# print(len(l))
+     a=[0,1,0,1,1,1,1,1,0]
+i=0
+pos=0
+while(i<len(a)):
+    if(a[i]==0):
+        a[i],a[pos]=a[pos],a[i]
+        pos+=1
+    i+=1
+print(a)

@@ -28,3 +28,4 @@ while i < len(lst1) and j < len(lst2):
         j += 1
 merged += lst1[i:] + lst2[j:]
 print("Merged list:", merged)
+# i should also be incremented in the while loop to avoid infinite loop.

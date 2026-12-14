@@ -55,4 +55,4 @@ if __name__ == '__main__':
 #         a[i],a[pos]=a[pos],a[i]
 #         pos+=1
 #     i+=1
-# print(a)
+# print(a).
